@@ -548,8 +548,11 @@ GND  ---| GND                |
 
 ---
 
-## Expected Output
-<img width="1035" height="806" alt="image" src="https://github.com/user-attachments/assets/51965fd1-7bf1-459d-bae7-5e20dbc848ad" />
+## Expected
+<img width="765" height="488" alt="WhatsApp Image 2026-12-09 at 11 12 18 AM" src="https://github.com/user-attachments/assets/587b6a05-e4ae-4f97-b924-e9a26bd9e6c5" />
+
+Output
+<img width="946" height="230" alt="image" src="https://github.com/user-attachments/assets/5e8044b9-ea1a-4a34-ad09-e000227559d0" />
 
 
 
